@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="wither_cage_fix"
+version="1.0.23-alpha.1"
+displayName="Wither Cage Fix (Unofficial NeoForge Port)"
+authors="Will (supersaiyansubtlety), Hari_Porter (unofficial NeoForge adaptation)"
+displayURL="https://modrinth.com/mod/wither-cage-fix"
+description="Changes Wither behavior by default: suppresses dangerous blue skulls requested by native Wither firing and restores a valid loaded prior target after save/reload. Set wither_cage_fix:allowBlueWitherSkulls true to restore vanilla blue-skull requests."
+[[dependencies.wither_cage_fix]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.268]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.wither_cage_fix]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+[[mixins]]
+config="wither-cage-fix.mixins.json"

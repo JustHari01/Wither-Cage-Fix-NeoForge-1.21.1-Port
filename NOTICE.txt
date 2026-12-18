@@ -1,0 +1,6 @@
+Wither Cage Fix (unofficial AI-assisted NeoForge adaptation by Hari_Porter)
+Upstream Wither Cage Fix 1.0.23+MC1.20-1.21.1 by Will (supersaiyansubtlety), MIT.
+Exact upstream commit: https://gitlab.com/supersaiyansubtlety/wither_cage_fix/-/tree/2bb42a0e75a481a9764bdb2498f0aceb0963f7c7
+Original release: https://modrinth.com/mod/wither-cage-fix/version/VnqLy3a4
+Original authorship and MIT notice retained. No upstream artwork, bundled libraries, or client features.
+This adaptation only gates native Wither-fired dangerous requests; it leaves loaded skull data and other mods' direct skull state untouched.
